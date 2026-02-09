@@ -218,15 +218,18 @@ def:pub app -> any {
     }
 
     return
-        <AuthForm
-            isSignup={isSignup}
-            username={username}
-            password={password}
-            error={error}
-            loading={loading}
-            onUsernameChange={lambda e: any -> None { username = e.target.value; }}
-            onPasswordChange={lambda e: any -> None { password = e.target.value; }}
-            onSubmit={handleSubmit}
-            onToggleMode={lambda -> None { isSignup = not isSignup; error = ""; }}
-        />;
+        <div className="auth-form-container" data-theme={theme}>
+            <AuthForm
+                isSignup={isSignup}
+                username={username}
+                password={password}
+                error={error}
+                loading={loading}
+                onUsernameChange={lambda e: any -> None { username = e.target.value; }}
+                onPasswordChange={lambda e: any -> None { password = e.target.value; }}
+                onSubmit={handleSubmit}
+                onToggleMode={lambda -> None { isSignup = not isSignup; error = ""; }}
+                data-theme={theme}
+            />
+        </div>;
 }

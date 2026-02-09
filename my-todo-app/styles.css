@@ -162,6 +162,70 @@
     --color-spinner-top: hsl(calc(var(--themeClr) + 120), 60%, 45%);
 }
 
+/* Dark Theme */
+.auth-form-container[data-theme="dark"] {
+    /* Backgrounds */
+    --color-bg-gradient: hsl(210, 10%, 10%);
+    --color-card-bg: hsl(210, 10%, 15%);
+    --color-card-border: hsla(0, 0%, 100%, 0.1);
+
+    /* Text */
+    --color-text-primary: hsl(0, 0%, 100%);
+    --color-text-secondary: hsla(0, 0%, 100%, 0.6);
+    --color-text-tertiary: hsla(0, 0%, 100%, 0.5);
+
+    /* Inputs */
+    --color-input-bg: hsl(210, 10%, 12%);
+    --color-input-border: hsla(0, 0%, 100%, 0.2);
+
+    /* Buttons */
+    --color-btn-add-bg: hsl(210, 70%, 50%);
+    --color-btn-add-color: hsl(0, 0%, 100%);
+    --color-btn-signout-bg: hsla(0, 0%, 100%, 0.1);
+    --color-btn-signout-color: hsl(0, 0%, 100%);
+    --color-btn-signout-border: hsla(0, 0%, 100%, 0.2);
+
+    /* Auth Error */
+    --color-auth-error-bg: hsl(0, 70%, 30%);
+    --color-auth-error-border: hsl(0, 70%, 50%);
+    --color-auth-error: hsl(0, 70%, 90%);
+
+    /* Auth Logo */
+    --color-auth-logo-bg: hsl(210, 20%, 20%);
+}
+
+/* Light Theme */
+.auth-form-container[data-theme="light"] {
+    /* Backgrounds */
+    --color-bg-gradient: hsl(0, 0%, 96%);
+    --color-card-bg: hsl(0, 0%, 100%);
+    --color-card-border: hsl(0, 0%, 80%);
+
+    /* Text */
+    --color-text-primary: hsl(0, 0%, 12%);
+    --color-text-secondary: hsla(0, 0%, 12%, 0.6);
+    --color-text-tertiary: hsla(0, 0%, 12%, 0.5);
+
+    /* Inputs */
+    --color-input-bg: hsl(0, 0%, 100%);
+    --color-input-border: hsl(0, 0%, 80%);
+
+    /* Buttons */
+    --color-btn-add-bg: hsl(210, 70%, 50%);
+    --color-btn-add-color: hsl(0, 0%, 100%);
+    --color-btn-signout-bg: hsla(0, 0%, 0%, 0.05);
+    --color-btn-signout-color: hsl(0, 0%, 12%);
+    --color-btn-signout-border: hsl(0, 0%, 80%);
+
+    /* Auth Error */
+    --color-auth-error-bg: hsl(0, 90%, 90%);
+    --color-auth-error-border: hsl(0, 70%, 50%);
+    --color-auth-error: hsl(0, 60%, 40%);
+
+    /* Auth Logo */
+    --color-auth-logo-bg: hsl(210, 10%, 90%);
+}
+
 /* Base / Reset */
 *,
 *::before,
