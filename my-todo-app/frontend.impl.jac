@@ -133,3 +133,7 @@ impl app.getIngredientsTotal -> float {
     }
     return total;
 }
+
+impl app.toggleTheme() -> None {
+    theme = "light" if theme == "dark" else "dark";
+}

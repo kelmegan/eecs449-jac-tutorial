@@ -26,7 +26,9 @@ def:pub app -> any {
         todosLoading: bool = True,
         mealInput: str = "",
         ingredients: list = [],
-        ingredientsLoading: bool = False;
+        ingredientsLoading: bool = False,
+        theme: str = "dark",
+        themeClr: number = 0;
 
     can with entry {
         isLoggedIn = jacIsLoggedIn();
@@ -55,6 +57,7 @@ def:pub app -> any {
     async def clearIngredients -> None;
     def handleMealKeyPress(e: any) -> None;
     def getIngredientsTotal -> float;
+    def toggleTheme() -> None;
 
     if checkingAuth {
         return
@@ -68,7 +71,7 @@ def:pub app -> any {
     if isLoggedIn {
         totalCost = getIngredientsTotal();
         return
-            <div className="app-container">
+            <div className="app-container" style={{ "--themeClr": themeClr }} data-theme={theme}>
                 <div className="app-content">
                     <div className="card">
                         <div className="card-header">
@@ -78,9 +81,24 @@ def:pub app -> any {
                                     Todo list with AI meal planning
                                 </p>
                             </div>
-                            <button onClick={handleLogout} className="btn-signout">
-                                Sign Out
-                            </button>
+                            <div className="header-btns">
+                                <button onClick={toggleTheme} className="btn-theme-tgl">
+                                    Switch Theme
+                                </button>
+                                <input
+                                    type="range"
+                                    min="0"
+                                    max="360"
+                                    value={themeClr}
+                                    onInput={lambda e: any -> None {
+                                        themeClr = e.target.value;
+                                    }}
+                                    className="theme-slider"
+                                />
+                                <button onClick={handleLogout} className="btn-signout">
+                                    Sign Out
+                                </button>
+                            </div>
                         </div>
                     </div>
                     <div className="two-column-layout">

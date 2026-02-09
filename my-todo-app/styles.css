@@ -1,3 +1,167 @@
+.theme-slider {
+    -webkit-appearance: none;
+    width: 160px;
+    height: 6px;
+    border-radius: 999px;
+    background: linear-gradient(90deg,
+            hsl(0, 70%, 50%),
+            hsl(60, 70%, 50%),
+            hsl(120, 70%, 50%),
+            hsl(180, 70%, 50%),
+            hsl(240, 70%, 50%),
+            hsl(300, 70%, 50%),
+            hsl(360, 70%, 50%));
+    outline: none;
+    cursor: pointer;
+}
+
+/* WebKit */
+.theme-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid rgba(0, 0, 0, 0.25);
+}
+
+/* Firefox */
+.theme-slider::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid rgba(0, 0, 0, 0.25);
+}
+
+.app-container[data-theme="dark"] {
+    /* Backgrounds */
+    --color-bg-base: hsl(var(--themeClr), 10%, 5%);
+    --color-bg-gradient: linear-gradient(135deg,
+            hsl(var(--themeClr), 10%, 5%) 0%,
+            hsl(var(--themeClr), 12%, 8%) 50%,
+            hsl(var(--themeClr), 10%, 5%) 100%);
+    --color-card-bg: hsla(var(--themeClr), 15%, 8%, 0.95);
+    --color-card-border: hsla(var(--themeClr), 60%, 50%, 0.2);
+
+    /* Text */
+    --color-text-primary: hsl(0, 0%, 100%);
+    --color-text-secondary: hsla(0, 0%, 100%, 0.5);
+    --color-text-tertiary: hsla(0, 0%, 100%, 0.6);
+
+    /* Inputs */
+    --color-input-bg: hsla(0, 0%, 100%, 0.05);
+    --color-input-border: hsla(var(--themeClr), 60%, 50%, 0.2);
+
+    /* Primary actions */
+    --color-btn-add-bg: linear-gradient(135deg,
+            hsl(var(--themeClr), 70%, 50%),
+            hsl(calc(var(--themeClr) + 20), 70%, 40%));
+    --color-btn-add-color: white;
+
+    /* Secondary buttons */
+    --color-btn-signout-bg: hsla(var(--themeClr), 60%, 50%, 0.15);
+    --color-btn-signout-color: hsl(var(--themeClr), 70%, 50%);
+    --color-btn-signout-border: hsla(var(--themeClr), 70%, 50%, 0.3);
+
+    /* Todos */
+    --color-todo-bg: hsla(0, 0%, 100%, 0.03);
+    --color-todo-border: hsla(var(--themeClr), 60%, 50%, 0.15);
+    --color-todo-checkbox-accent: hsl(var(--themeClr), 70%, 50%);
+    --color-todo-title: hsla(0, 0%, 100%, 0.9);
+    --color-todo-title-completed: hsla(0, 0%, 100%, 0.4);
+    --color-todo-delete: hsla(var(--themeClr), 60%, 50%, 0.5);
+
+    /* Badges */
+    --color-badge-bg: hsla(var(--themeClr), 60%, 50%, 0.13);
+    --color-badge-color: hsl(var(--themeClr), 70%, 50%);
+    --color-badge-border: hsla(var(--themeClr), 60%, 50%, 0.27);
+
+    /* Success / AI actions */
+    --color-btn-generate-bg: linear-gradient(135deg,
+            hsl(calc(var(--themeClr) + 120), 70%, 50%),
+            hsl(calc(var(--themeClr) + 140), 70%, 40%));
+    --color-btn-generate-color: white;
+
+    /* Ingredients */
+    --color-ingredient-bg: hsla(0, 0%, 100%, 0.03);
+    --color-ingredient-border: hsla(calc(var(--themeClr) + 120), 70%, 50%, 0.15);
+    --color-ingredient-name: hsla(0, 0%, 100%, 0.9);
+    --color-ingredient-qty: hsla(0, 0%, 100%, 0.45);
+
+    /* Totals */
+    --color-cost-label: hsla(calc(var(--themeClr) + 120), 70%, 50%, 0.85);
+    --color-ingredients-total: hsla(calc(var(--themeClr) + 120), 70%, 50%, 0.9);
+
+    /* Spinner */
+    --color-spinner-border: hsla(calc(var(--themeClr) + 120), 70%, 50%, 0.2);
+    --color-spinner-top: hsl(calc(var(--themeClr) + 120), 70%, 50%);
+}
+
+.app-container[data-theme="light"] {
+    /* Backgrounds */
+    --color-bg-base: hsl(var(--themeClr), 25%, 96%);
+    --color-bg-gradient: linear-gradient(135deg,
+            hsl(var(--themeClr), 25%, 98%) 0%,
+            hsl(var(--themeClr), 25%, 94%) 50%,
+            hsl(var(--themeClr), 25%, 98%) 100%);
+    --color-card-bg: hsla(var(--themeClr), 20%, 100%, 0.95);
+    --color-card-border: hsla(var(--themeClr), 60%, 50%, 0.25);
+
+    /* Text */
+    --color-text-primary: hsl(var(--themeClr), 15%, 12%);
+    --color-text-secondary: hsla(var(--themeClr), 15%, 12%, 0.6);
+    --color-text-tertiary: hsla(var(--themeClr), 15%, 12%, 0.7);
+
+    /* Inputs */
+    --color-input-bg: hsla(var(--themeClr), 10%, 0%, 0.04);
+    --color-input-border: hsla(var(--themeClr), 60%, 50%, 0.25);
+
+    /* Primary actions */
+    --color-btn-add-bg: linear-gradient(135deg,
+            hsl(var(--themeClr), 70%, 45%),
+            hsl(calc(var(--themeClr) + 20), 70%, 40%));
+    --color-btn-add-color: white;
+
+    /* Secondary buttons */
+    --color-btn-signout-bg: hsla(var(--themeClr), 60%, 50%, 0.12);
+    --color-btn-signout-color: hsl(var(--themeClr), 65%, 40%);
+    --color-btn-signout-border: hsla(var(--themeClr), 65%, 45%, 0.3);
+
+    /* Todos */
+    --color-todo-bg: hsla(var(--themeClr), 10%, 0%, 0.03);
+    --color-todo-border: hsla(var(--themeClr), 60%, 50%, 0.2);
+    --color-todo-checkbox-accent: hsl(var(--themeClr), 65%, 45%);
+    --color-todo-title: hsl(var(--themeClr), 15%, 12%);
+    --color-todo-title-completed: hsla(var(--themeClr), 15%, 12%, 0.4);
+    --color-todo-delete: hsla(var(--themeClr), 60%, 45%, 0.6);
+
+    /* Badges */
+    --color-badge-bg: hsla(var(--themeClr), 60%, 50%, 0.15);
+    --color-badge-color: hsl(var(--themeClr), 65%, 40%);
+    --color-badge-border: hsla(var(--themeClr), 60%, 45%, 0.3);
+
+    /* Success */
+    --color-btn-generate-bg: linear-gradient(135deg,
+            hsl(calc(var(--themeClr) + 120), 60%, 45%),
+            hsl(calc(var(--themeClr) + 140), 60%, 40%));
+    --color-btn-generate-color: white;
+
+    /* Ingredients */
+    --color-ingredient-bg: hsla(var(--themeClr), 10%, 0%, 0.03);
+    --color-ingredient-border: hsla(calc(var(--themeClr) + 120), 60%, 45%, 0.2);
+    --color-ingredient-name: hsl(var(--themeClr), 15%, 12%);
+    --color-ingredient-qty: hsla(var(--themeClr), 15%, 12%, 0.5);
+
+    /* Totals */
+    --color-cost-label: hsl(calc(var(--themeClr) + 120), 60%, 40%);
+    --color-ingredients-total: hsl(calc(var(--themeClr) + 120), 60%, 35%);
+
+    /* Spinner */
+    --color-spinner-border: hsla(calc(var(--themeClr) + 120), 60%, 45%, 0.25);
+    --color-spinner-top: hsl(calc(var(--themeClr) + 120), 60%, 45%);
+}
+
 /* Base / Reset */
 *,
 *::before,
@@ -11,14 +175,14 @@
 html {
     margin: 0;
     padding: 0;
-    background: #0a0a0a;
+    background: var(--color-bg-base);
 }
 
 body {
     margin: 0 !important;
     padding: 0 !important;
     font-family: system-ui, -apple-system, sans-serif;
-    background: linear-gradient(135deg, #0a0a0a 0%, #151010 50%, #0a0a0a 100%);
+    background: var(--color-bg-gradient);
     min-height: 100vh;
     -webkit-font-smoothing: antialiased;
 }
@@ -31,7 +195,7 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(135deg, #0a0a0a 0%, #151010 50%, #0a0a0a 100%);
+    background: var(--color-bg-gradient);
     padding: 2rem;
     font-family: system-ui, -apple-system, sans-serif;
     overflow: auto;
@@ -47,9 +211,9 @@ body {
 
 /* Card */
 .card {
-    background: rgba(25, 20, 20, 0.95);
+    background: var(--color-card-bg);
     border-radius: 16px;
-    border: 1px solid rgba(200, 80, 50, 0.2);
+    border: 1px solid var(--color-card-border);
     padding: 1.5rem;
 }
 
@@ -62,30 +226,44 @@ body {
 
 .app-title {
     margin: 0;
-    color: white;
+    color: var(--color-text-primary);
     font-size: 1.75rem;
 }
 
 .app-subtitle {
     margin: 0.25rem 0 0 0;
-    color: rgba(255, 255, 255, 0.5);
+    color: var(--color-text-secondary);
     font-size: 0.85rem;
+}
+
+.theme-slider {
+    margin-right: 8px;
 }
 
 /* Buttons */
 .btn-signout {
     padding: 0.5rem 1rem;
-    background: rgba(200, 80, 50, 0.15);
-    color: #d45a30;
-    border: 1px solid rgba(200, 80, 50, 0.3);
+    background: var(--color-btn-signout-bg);
+    color: var(--color-btn-signout-color);
+    border: 1px solid var(--color-btn-signout-border);
     border-radius: 8px;
     cursor: pointer;
 }
 
+.btn-theme-tgl {
+    padding: 0.5rem 1rem;
+    background: var(--color-btn-signout-bg);
+    color: var(--color-btn-signout-color);
+    border: 1px solid var(--color-btn-signout-border);
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
 .btn-add {
     padding: 0.75rem 1.5rem;
-    background: linear-gradient(135deg, #d45a30, #a33d1a);
-    color: white;
+    background: var(--color-btn-add-bg);
+    color: var(--color-btn-add-color);
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -102,10 +280,10 @@ body {
 .todo-input {
     flex: 1;
     padding: 0.75rem 1rem;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(200, 80, 50, 0.2);
+    background: var(--color-input-bg);
+    border: 1px solid var(--color-input-border);
     border-radius: 8px;
-    color: white;
+    color: var(--color-text-primary);
     font-size: 1rem;
     outline: none;
 }
@@ -114,13 +292,13 @@ body {
 .loading-message {
     text-align: center;
     padding: 2rem;
-    color: rgba(255, 255, 255, 0.6);
+    color: var(--color-text-tertiary);
 }
 
 .empty-message {
     text-align: center;
     padding: 3rem;
-    color: rgba(255, 255, 255, 0.6);
+    color: var(--color-text-tertiary);
 }
 
 .remaining-count {
@@ -135,9 +313,9 @@ body {
     align-items: center;
     gap: 0.75rem;
     padding: 0.75rem 1rem;
-    background: rgba(255, 255, 255, 0.03);
+    background: var(--color-todo-bg);
     border-radius: 10px;
-    border: 1px solid rgba(200, 80, 50, 0.15);
+    border: 1px solid var(--color-todo-border);
     margin-bottom: 0.5rem;
 }
 
@@ -145,17 +323,17 @@ body {
     width: 18px;
     height: 18px;
     cursor: pointer;
-    accent-color: #d45a30;
+    accent-color: var(--color-todo-checkbox-accent);
 }
 
 .todo-title {
     flex: 1;
-    color: rgba(255, 255, 255, 0.9);
+    color: var(--color-todo-title);
 }
 
 .todo-title-completed {
     flex: 1;
-    color: rgba(255, 255, 255, 0.4);
+    color: var(--color-todo-title-completed);
     text-decoration: line-through;
 }
 
@@ -165,15 +343,15 @@ body {
     font-size: 0.65rem;
     font-weight: 600;
     text-transform: uppercase;
-    background: rgba(200, 80, 50, 0.13);
-    color: #d45a30;
-    border: 1px solid rgba(200, 80, 50, 0.27);
+    background: var(--color-badge-bg);
+    color: var(--color-badge-color);
+    border: 1px solid var(--color-badge-border);
 }
 
 .todo-delete-btn {
     background: none;
     border: none;
-    color: rgba(200, 80, 50, 0.5);
+    color: var(--color-todo-delete);
     cursor: pointer;
     padding: 0.25rem;
     font-size: 1.2rem;
@@ -191,14 +369,14 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, #0a0a0a 0%, #151010 50%, #0a0a0a 100%);
+    background: var(--color-bg-gradient);
     font-family: system-ui, -apple-system, sans-serif;
 }
 
 .auth-card {
-    background: rgba(25, 20, 20, 0.95);
+    background: var(--color-card-bg);
     border-radius: 20px;
-    border: 1px solid rgba(200, 80, 50, 0.2);
+    border: 1px solid var(--color-card-border);
     padding: 2.5rem;
     width: 100%;
     max-width: 400px;
@@ -213,36 +391,36 @@ body {
     width: 60px;
     height: 60px;
     margin: 0 auto 1rem;
-    background: linear-gradient(135deg, #d45a30, #a33d1a);
+    background: var(--color-auth-logo-bg);
     border-radius: 16px;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 0.7rem;
-    color: white;
+    color: var(--color-text-primary);
     font-weight: bold;
 }
 
 .auth-title {
     margin: 0;
-    color: white;
+    color: var(--color-text-primary);
     font-size: 1.75rem;
     font-weight: bold;
 }
 
 .auth-subtitle {
     margin: 0.5rem 0 0;
-    color: rgba(255, 255, 255, 0.6);
+    color: var(--color-text-tertiary);
     font-size: 0.9rem;
 }
 
 .auth-error {
     margin-bottom: 1.5rem;
     padding: 0.875rem;
-    background: rgba(239, 68, 68, 0.15);
-    border: 1px solid rgba(239, 68, 68, 0.3);
+    background: var(--color-auth-error-bg);
+    border: 1px solid var(--color-auth-error-border);
     border-radius: 10px;
-    color: #f87171;
+    color: var(--color-auth-error);
     font-size: 0.9rem;
 }
 
@@ -256,7 +434,7 @@ body {
 
 .form-label {
     display: block;
-    color: rgba(255, 255, 255, 0.6);
+    color: var(--color-text-tertiary);
     font-size: 0.85rem;
     margin-bottom: 0.5rem;
 }
@@ -264,10 +442,10 @@ body {
 .auth-input {
     width: 100%;
     padding: 0.875rem 1rem;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(200, 80, 50, 0.2);
+    background: var(--color-input-bg);
+    border: 1px solid var(--color-input-border);
     border-radius: 10px;
-    color: white;
+    color: var(--color-text-primary);
     font-size: 1rem;
     outline: none;
     box-sizing: border-box;
@@ -276,8 +454,8 @@ body {
 .auth-submit {
     width: 100%;
     padding: 0.875rem;
-    background: linear-gradient(135deg, #d45a30, #a33d1a);
-    color: white;
+    background: var(--color-btn-add-bg);
+    color: var(--color-btn-add-color);
     border: none;
     border-radius: 10px;
     font-size: 1rem;
@@ -295,14 +473,14 @@ body {
 }
 
 .auth-toggle-text {
-    color: rgba(255, 255, 255, 0.5);
+    color: var(--color-text-secondary);
     font-size: 0.9rem;
 }
 
 .auth-toggle-btn {
     background: none;
     border: none;
-    color: #d45a30;
+    color: var(--color-btn-signout-color);
     font-weight: 600;
     cursor: pointer;
     font-size: 0.9rem;
@@ -331,21 +509,21 @@ body {
 /* Meal Planner Panel */
 .panel-title {
     margin: 0 0 0.25rem 0;
-    color: white;
+    color: var(--color-text-primary);
     font-size: 1.25rem;
     font-weight: 700;
 }
 
 .panel-subtitle {
     margin: 0 0 1rem 0;
-    color: rgba(255, 255, 255, 0.5);
+    color: var(--color-text-secondary);
     font-size: 0.85rem;
 }
 
 .btn-generate {
     padding: 0.75rem 1.5rem;
-    background: linear-gradient(135deg, #22c55e, #15803d);
-    color: white;
+    background: var(--color-btn-generate-bg);
+    color: var(--color-btn-generate-color);
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -360,9 +538,9 @@ body {
 
 .btn-clear {
     padding: 0.4rem 1rem;
-    background: rgba(255, 255, 255, 0.05);
-    color: rgba(255, 255, 255, 0.5);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: var(--color-btn-clear-bg);
+    color: var(--color-btn-clear-color);
+    border: 1px solid var(--color-btn-clear-border);
     border-radius: 8px;
     cursor: pointer;
     font-size: 0.85rem;
@@ -375,9 +553,9 @@ body {
     justify-content: space-between;
     gap: 0.75rem;
     padding: 0.75rem 1rem;
-    background: rgba(255, 255, 255, 0.03);
+    background: var(--color-ingredient-bg);
     border-radius: 10px;
-    border: 1px solid rgba(34, 197, 94, 0.15);
+    border: 1px solid var(--color-ingredient-border);
     margin-bottom: 0.5rem;
 }
 
@@ -388,12 +566,12 @@ body {
 }
 
 .ingredient-name {
-    color: rgba(255, 255, 255, 0.9);
+    color: var(--color-ingredient-name);
     font-size: 0.95rem;
 }
 
 .ingredient-qty {
-    color: rgba(255, 255, 255, 0.45);
+    color: var(--color-ingredient-qty);
     font-size: 0.8rem;
 }
 
@@ -410,13 +588,13 @@ body {
     font-size: 0.65rem;
     font-weight: 600;
     text-transform: uppercase;
-    background: rgba(234, 179, 8, 0.15);
-    color: #eab308;
-    border: 1px solid rgba(234, 179, 8, 0.3);
+    background: var(--color-carb-badge-bg);
+    color: var(--color-carb-badge-color);
+    border: 1px solid var(--color-carb-badge-border);
 }
 
 .cost-label {
-    color: rgba(34, 197, 94, 0.85);
+    color: var(--color-cost-label);
     font-size: 0.85rem;
     font-weight: 600;
     white-space: nowrap;
@@ -428,11 +606,11 @@ body {
     align-items: center;
     margin-top: 1rem;
     padding-top: 0.75rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid var(--color-ingredients-footer-border);
 }
 
 .ingredients-total {
-    color: rgba(34, 197, 94, 0.9);
+    color: var(--color-ingredients-total);
     font-size: 1rem;
     font-weight: 700;
 }
@@ -440,8 +618,8 @@ body {
 .generating-spinner {
     width: 24px;
     height: 24px;
-    border: 3px solid rgba(34, 197, 94, 0.2);
-    border-top-color: #22c55e;
+    border: 3px solid var(--color-spinner-border);
+    border-top-color: var(--color-spinner-top);
     border-radius: 50%;
     animation: spin 0.8s linear infinite;
     margin: 0 auto 0.75rem;

@@ -7,6 +7,8 @@ Megan Kelly (UMID: 88405273)
 
 <!-- TODO: add A brief description of the feature you added and A short explanation of how your feature works and where the relevant code is located-->
 
+I add theme toggling for light and dark mode on my todo app. The styles.css file contains the css variables that define light and dark mode. The definition of the toggling function as well as the addition of a toggle button is in frontend.cl.jac while the implementation of the toggling function is in frontend.impl.jac. I also added a color slider to tint the color of the page in each theme which follows a similar organization.
+
 ## Running the Application
 
 0. Open python environment `source jaseci-env/bin/activate` or other path if different
